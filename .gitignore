@@ -1,0 +1,4 @@
+# comment -> to ignire all txt files in git 
+
+*.txt
+*.pdf
